@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKGR-STORE - Tienda Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="https://via.placeholder.com/150x50?text=AKGR-STORE" alt="AKGR-STORE Logo">
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#ropa">Ropa</a></li>
+                    <li><a href="#papeleria">Papelería</a></li>
+                    <li><a href="#perfumes">Perfumes</a></li>
+                    <li><a href="#maquillaje">Maquillaje</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Buscar productos...">
+                </div>
+                <div class="cart-icon">
+                    <span id="cart-count">0</span>
+                    🛒
+                </div>
+                <button id="theme-toggle">🌙</button>
+            </div>
+            <div id="hamburger-menu" class="hamburger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="products" class="container">
+            <h2>Productos Destacados</h2>
+            <div class="filters">
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="Ropa">Ropa</button>
+                <button class="filter-btn" data-category="Papeleria">Papelería</button>
+                <button class="filter-btn" data-category="Perfumes">Perfumes</button>
+                <button class="filter-btn" data-category="Maquillaje">Maquillaje</button>
+            </div>
+            <div id="product-grid" class="product-grid">
+                <!-- Productos se cargarán aquí -->
+            </div>
+        </section>
+    </main>
+
+    <section id="contact" class="container">
+        <h2>Contacto</h2>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Tu Nombre" required>
+            <input type="email" name="email" placeholder="Tu Email" required>
+            <textarea name="message" placeholder="Tu Mensaje" required></textarea>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <span class="close-cart">&times;</span>
+            <h2>Tu Carrito</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <p>Total: <span id="cart-total-price">$0</span></p>
+            </div>
+            <button id="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AKGR-STORE. Todos los derechos reservados.</p>
+            <div class="contact-info">
+                <p><strong>Dirección:</strong> Calle 11 #19-34, Honda (Tolima)</p>
+                <p><strong>Teléfono:</strong> 317 436 1098</p>
+                <p><strong>Email:</strong> info@akgrstore.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
